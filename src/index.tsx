@@ -31,6 +31,9 @@ const removeNullPostFromFileUploadMiddleware = ( options, next ) => {
 	return next( options );
 };
 
+// Export createEditor globally for dynamic initialization (e.g., BuddyBoss compatibility).
+( window as any ).blocksEverywhereCreateEditor = createEditor;
+
 domReady( () => {
 	// Stops an error when Gutenberg tries to save a post with a file upload and we dont have a post ID
 	apiFetch.use( removeNullPostFromFileUploadMiddleware );

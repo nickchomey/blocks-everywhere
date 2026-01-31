@@ -8,3 +8,4 @@ dist/
 .idea
 /.phpunit.result.cache
 svn
+isolated-block-editor/

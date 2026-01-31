@@ -160,7 +160,7 @@ abstract class Handler {
 	 * @return string[]
 	 */
 	protected function get_allowed_blocks_from_allowed_tags( array $allowed_tags ) {
-		$allowed = [ 'core/paragraph', 'core/list', 'core/code', 'core/list-item' ];
+		$allowed = [ 'core/paragraph', 'core/list', 'core/code', 'core/list-item', 'core/columns', 'core/column' ];
 		$convert = [
 			'blockquote' => 'core/quote',
 			'h1'         => 'core/heading',

@@ -48,6 +48,7 @@
 	},
 	"dependencies": {
 		"@automattic/color-studio": "^2.5.0",
+		"@automattic/isolated-block-editor": "file:./isolated-block-editor",
 		"@automattic/typography": "^1.0.0",
 		"@chubes4/isolated-block-editor": "file:../../isolated-block-editor",
 		"@wordpress/interface": "^9.21.0",
